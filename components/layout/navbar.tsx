@@ -39,13 +39,16 @@ export function Navbar() {
             size="icon"
             className="md:hidden"
             aria-label="Menu"
+            aria-expanded={isOpen}
+            aria-controls="mobile-navigation"
+            type="button"
             onClick={() => setIsOpen((current) => !current)}
           >
             {isOpen ? <X className="size-5" /> : <Menu className="size-5" />}
           </Button>
         </div>
         {isOpen ? (
-          <div className="border-t py-4 md:hidden">
+          <div id="mobile-navigation" className="border-t py-4 md:hidden">
             <nav className="flex flex-col gap-3">
               {navItems.map((item) => (
                 <a

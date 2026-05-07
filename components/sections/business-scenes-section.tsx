@@ -22,12 +22,13 @@ export function BusinessScenesSection() {
                 <div className="p-3">
                   <Image
                     src={item.image}
-                    alt={item.title}
-                    width={640}
-                    height={480}
-                    className="h-52 w-full rounded-[1.25rem] object-cover"
-                    loading="lazy"
-                  />
+                  alt={item.title}
+                  width={640}
+                  height={480}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
+                  className="h-52 w-full rounded-[1.25rem] object-cover"
+                  loading="lazy"
+                />
                 </div>
                 <CardHeader>
                   <CardTitle>{item.title}</CardTitle>

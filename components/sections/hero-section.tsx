@@ -65,6 +65,7 @@ export function HeroSection() {
                 width={720}
                 height={720}
                 priority
+                sizes="(max-width: 640px) 100vw, 50vw"
                 className="h-full w-full rounded-[1.5rem] object-cover"
               />
             </div>

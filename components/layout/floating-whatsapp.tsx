@@ -8,7 +8,7 @@ export function FloatingWhatsApp() {
       <a
         href={whatsappLink}
         target="_blank"
-        rel="noreferrer"
+        rel="noopener noreferrer"
         aria-label="Hubungi kami via WhatsApp"
         className="fixed bottom-5 right-5 z-50 hidden items-center gap-2 rounded-full bg-[var(--accent)] px-4 py-3 text-sm font-semibold text-white shadow-[0_16px_32px_rgba(31,111,95,0.28)] transition hover:-translate-y-1 hover:bg-[#17594d] md:inline-flex"
       >
@@ -19,7 +19,7 @@ export function FloatingWhatsApp() {
         <a
           href={whatsappLink}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
           aria-label="Chat WhatsApp Sekarang"
           className="flex w-full items-center justify-center gap-2 rounded-full bg-[var(--accent)] px-4 py-3 text-sm font-semibold text-white shadow-[0_10px_20px_rgba(31,111,95,0.24)] transition hover:bg-[#17594d]"
         >

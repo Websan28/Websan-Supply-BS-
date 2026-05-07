@@ -12,9 +12,13 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: {
+    canonical: siteUrl,
+  },
   title: "Bisnis Supply | Supplier Kebutuhan Usaha Cepat, Fleksibel, dan Profesional",
   description:
     "Bisnis Supply membantu kebutuhan usaha untuk laundry, UMKM, kantor, cafe kecil, dan cleaning service dengan fast response, supply rutin, order fleksibel, dan konsultasi gratis via WhatsApp.",
+  applicationName: companyInfo.name,
   keywords: [
     "supplier kebutuhan usaha",
     "supplier laundry",
@@ -36,6 +40,11 @@ export const metadata: Metadata = {
     title: companyInfo.name,
     description:
       "Bisnis Supply siap membantu operasional bisnis Anda dengan respon cepat dan proses order yang lebih praktis.",
+  },
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
   },
 };
 

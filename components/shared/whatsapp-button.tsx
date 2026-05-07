@@ -25,7 +25,7 @@ export function WhatsAppButton({
 
   return (
     <Button asChild className={cn(className)} size={size} variant={variant}>
-      <a href={href} target="_blank" rel="noreferrer" aria-label={label}>
+      <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
         <MessageCircle className="size-4" />
         {label}
       </a>

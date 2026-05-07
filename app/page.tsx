@@ -33,7 +33,7 @@ export default function Home() {
     areaServed: companyInfo.area,
     openingHours: companyInfo.hours,
     description:
-      "Supplier kebutuhan usaha untuk laundry, UMKM, kantor, cafe kecil, dan cleaning service dengan layanan cepat, fleksibel, dan siap supply rutin.",
+      "Bisnis Supply membantu kebutuhan usaha untuk laundry, UMKM, kantor, cafe kecil, dan cleaning service dengan layanan cepat, fleksibel, dan siap support supply rutin.",
   };
 
   return (

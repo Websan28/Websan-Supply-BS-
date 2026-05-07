@@ -29,7 +29,7 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white/60">Kontak</h4>
           <div className="mt-4 grid gap-4 text-sm text-white/80">
-            <a href={whatsappLink} target="_blank" rel="noreferrer" className="flex items-center gap-3 transition hover:text-white">
+            <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-white">
               <MessageCircleMore className="size-4" />
               WhatsApp: {companyInfo.whatsappDisplay}
             </a>
